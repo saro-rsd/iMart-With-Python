@@ -1,0 +1,17 @@
+print("-----------------------------------------------")
+print("Welcome to iMart Customer Service")
+print("-----------------------------------------------")
+
+phone_number = input("Enter Customer phone number: ")
+print()
+customer_name = input("Enter Customer name: ")
+print()
+print("-----------------------------------------------")
+
+basmathi = float(input("Basmathi Rice Qty (kg) : "))
+dhal = float(input("Dhal Qty (kg)          : "))
+sugar = float(input("Sugar Qty (kg)         : "))
+higland = int(input("Higland Qty            : "))
+yoghurt = int(input("Yoghurt Qty            : "))
+floar = float(input("Floar Qty (kg)         : "))
+soap = int(input("Soap Qty              : "))
