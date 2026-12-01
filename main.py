@@ -39,10 +39,10 @@ print(f"|             | Discount(10%)|{0.1 * (basmathi * 250.00 + dhal * 180.00 
 print(f"|             | Price        |{(basmathi * 250.00 + dhal * 180.00 + sugar * 150.00 + higland * 1200.00 + yoghurt * 50.00 + floar * 120.00 + soap * 160.00) - (0.1 * (basmathi * 250.00 + dhal * 180.00 + sugar * 150.00 + higland * 1200.00 + yoghurt * 50.00 + floar * 120.00 + soap * 160.00)):<16.2f}|")
 print()
 cash = float(input("Enter Cash Amount: "))
-print("-----------------------------------------------")
+print("-------------------------------------")
 print(f"| Net Amount     |  {(basmathi * 250.00 + dhal * 180.00 + sugar * 150.00 + higland * 1200.00 + yoghurt * 50.00 + floar * 120.00 + soap * 160.00) - (0.1 * (basmathi * 250.00 + dhal * 180.00 + sugar * 150.00 + higland * 1200.00 + yoghurt * 50.00 + floar * 120.00 + soap * 160.00)):<16.2f}|")
 print(f"|  Cash           | {cash:<16.2f}|")
-print("-----------------------------------------------")
+print("-------------------------------------")
 print(f"|  Change         | {cash - ((basmathi * 250.00 + dhal * 180.00 + sugar * 150.00 + higland * 1200.00 + yoghurt * 50.00 + floar * 120.00 + soap * 160.00) - (0.1 * (basmathi * 250.00 + dhal * 180.00 + sugar * 150.00 + higland * 1200.00 + yoghurt * 50.00 + floar * 120.00 + soap * 160.00))):<16.2f}|")
-print("-----------------------------------------------")
+print("-------------------------------------")
 
